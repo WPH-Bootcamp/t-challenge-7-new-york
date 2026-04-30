@@ -118,6 +118,26 @@ Sebelum submit, pastikan:
 - [ ] Error handling sudah ditangani dengan baik
 - [ ] Imports dan exports sudah benar
 
+## Kriteria Penilaian
+
+| Kriteria | Bobot | Deskripsi |
+|----------|-------|-----------|
+| **Type Safety** | 25% | - Penggunaan TypeScript yang proper (no `any` types)<br>- Interface dan type definitions yang lengkap<br>- Type guards untuk validasi runtime |
+| **Functionality** | 30% | - Fitur CRUD berjalan dengan baik<br>- Format tampilan sesuai spesifikasi<br>- Data persistence (read/write JSON) |
+| **Code Quality** | 20% | - Struktur kode rapi dan modular<br>- Penamaan variabel/fungsi yang deskriptif<br>- Proper imports/exports antar module |
+| **Error Handling** | 15% | - Try-catch untuk operasi file<br>- Validasi input user<br>- Error messages yang informatif |
+| **Best Practices** | 10% | - Mengikuti panduan pengembangan<br>- No TypeScript compile errors<br>- Code yang maintainable |
+
+### Detail Penilaian per File
+
+| File | Poin Utama |
+|------|-----------|
+| `types.ts` | Interface Todo lengkap dengan tipe data yang sesuai |
+| `utils.ts` | Type guards untuk validasi Todo dan Todo array |
+| `storage.ts` | Error handling saat baca/tulis file, folder data otomatis dibuat |
+| `todoService.ts` | CRUD operations dengan type-safe parameters |
+| `index.ts` | Menu interaktif dengan validasi input dan loop sampai exit |
+
 ## Tips
 
 1. Kerjakan satu file per waktu, mulai dari types.ts
